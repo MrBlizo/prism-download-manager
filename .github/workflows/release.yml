@@ -3,6 +3,7 @@ name: Release builds
 on:
   push:
     tags: ["v*"]
+    branches: [windows-test-build]
   workflow_dispatch:
 
 permissions:
